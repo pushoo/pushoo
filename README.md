@@ -10,6 +10,21 @@
 
 Hi, I'm **Pushpak**. I make short, practical videos on cybersecurity, identity and data engineering, and every series comes with code you can run yourself. Each video is one concept with one concrete example, so you get to "I get it" fast.
 
+## 🔥 Most-watched videos
+
+<table>
+  <tr>
+    <td align="center" width="33%"><a href="https://www.youtube.com/watch?v=yj1wrHf9BaM"><img src="https://i.ytimg.com/vi/yj1wrHf9BaM/maxresdefault.jpg" alt="CISSP Domain 8 Questions + Exam Tips" width="100%"></a><br><sub><b>CISSP Domain 8 Questions + Exam Tips</b></sub></td>
+    <td align="center" width="33%"><a href="https://www.youtube.com/watch?v=8vzEXjhprNM"><img src="https://i.ytimg.com/vi/8vzEXjhprNM/maxresdefault.jpg" alt="CISSP Domain 1 Full Course (1 hour)" width="100%"></a><br><sub><b>CISSP Domain 1 Full Course (1 hour)</b></sub></td>
+    <td align="center" width="33%"><a href="https://www.youtube.com/watch?v=tmE27ETqBtQ"><img src="https://i.ytimg.com/vi/tmE27ETqBtQ/maxresdefault.jpg" alt="SailPoint #1: Identity Cube Explained" width="100%"></a><br><sub><b>SailPoint #1: Identity Cube Explained</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="33%"><a href="https://www.youtube.com/watch?v=GHRKCR3E8M4"><img src="https://i.ytimg.com/vi/GHRKCR3E8M4/maxresdefault.jpg" alt="k-Anonymity Explained with a Real Example" width="100%"></a><br><sub><b>k-Anonymity Explained with a Real Example</b></sub></td>
+    <td align="center" width="33%"><a href="https://www.youtube.com/watch?v=TKnNUMXWvfc"><img src="https://i.ytimg.com/vi/TKnNUMXWvfc/maxresdefault.jpg" alt="CISSP Domain 3: AI/ML Security Architecture" width="100%"></a><br><sub><b>CISSP Domain 3: AI/ML Security Architecture</b></sub></td>
+    <td align="center" width="33%"><a href="https://www.youtube.com/watch?v=XQlgXDfsLnc"><img src="https://i.ytimg.com/vi/XQlgXDfsLnc/maxresdefault.jpg" alt="SailPoint #7: Onboard Any App into ISC" width="100%"></a><br><sub><b>SailPoint #7: Onboard Any App into ISC</b></sub></td>
+  </tr>
+</table>
+
 ## ▶ Free courses on YouTube
 
 | Course | Watch | Code |

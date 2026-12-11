@@ -18,7 +18,7 @@
 ```yaml
 name: Pushpak Sharma
 based_in: Toronto, Canada 🇨🇦
-role: Business Systems Analyst @ CIBC
+role: Consultant, Business System Analyst @ CIBC
 certs: [ISC2 CC]
 studying: CISSP
 wins: [Ellehack'23 Winner, Erasmus Scholar]
